@@ -1,4 +1,4 @@
 {
-  "version": "0.4.0",
-  "summary": "Open a vehicle to use the Asset Library. Studio 0.4.0 improves livery fitting and exterior paint controls, adds a nine-step tutorial and lets you manage update notices in About."
+  "version": "0.4.1",
+  "summary": "Review the revised terms, billing and privacy notices. Manage Patreon email settings, prepare a data request and choose whether Studio checks GitHub daily. Daily checks now require an opt-in."
 }
