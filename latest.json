@@ -1,4 +1,4 @@
 {
   "version": "0.5.3",
-  "summary": "Drop an unprotected GTA V Legacy dlc.rpf into Studio. Preview the vehicles and warnings, extract a fresh FiveM resource with models, textures, handling, tuning and supported audio, then open a car for editing. This update also fixes a crash when loading very narrow textures. Enhanced models need a Legacy version."
+  "summary": "Convert unprotected GTA V Legacy dlc.rpf files to FiveM resources. Preview cars and warnings before export. Fixed a crash when loading narrow DDS textures."
 }
