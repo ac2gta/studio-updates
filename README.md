@@ -4,10 +4,11 @@
 
 This repository publishes [version notices](latest.json) for AC2GTA Studio. Members get Windows downloads through Patreon.
 
-## Studio 0.5.3 | Vehicle DLC import
+## Studio 0.5.4 | FiveM tuning and lighting
 
-- You can now import GTA V Legacy DLC cars and export them as FiveM-ready resources.
-- Fixed a crash when loading narrow DDS textures.
+- Fit linked body kits on FiveM cars and export them assembled.
+- Fixed offset LED strips and missing animated props.
+- Added four Christmas decorations.
 
 ## Checking for updates
 

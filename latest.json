@@ -1,4 +1,4 @@
 {
-  "version": "0.5.3",
-  "summary": "You can now import GTA V Legacy DLC cars and export them as FiveM-ready resources. Fixed a crash when loading narrow DDS textures."
+  "version": "0.5.4",
+  "summary": "Fit linked body kits on FiveM cars and export them assembled. Fixed offset LED strips and missing animated props. Added four Christmas decorations."
 }
