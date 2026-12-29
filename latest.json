@@ -1,4 +1,4 @@
 {
   "version": "0.5.3",
-  "summary": "Convert unprotected GTA V Legacy dlc.rpf files to FiveM resources. Preview cars and warnings before export. Fixed a crash when loading narrow DDS textures."
+  "summary": "You can now import GTA V Legacy DLC cars and export them as FiveM-ready resources. Fixed a crash when loading narrow DDS textures."
 }

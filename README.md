@@ -6,8 +6,7 @@ This repository publishes [version notices](latest.json) for AC2GTA Studio. Memb
 
 ## Studio 0.5.3 | Vehicle DLC import
 
-- Convert unprotected GTA V Legacy `dlc.rpf` files to FiveM resources.
-- Preview cars and warnings before export.
+- You can now import GTA V Legacy DLC cars and export them as FiveM-ready resources.
 - Fixed a crash when loading narrow DDS textures.
 
 ## Checking for updates
