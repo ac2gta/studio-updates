@@ -4,6 +4,14 @@
 
 This repository publishes [version notices](latest.json) for AC2GTA Studio. Members get Windows downloads through Patreon.
 
+## Studio 0.6.0 | GTA VI BETA
+
+- Edit ZFT vehicles and ZDR parts in a Vice City themed workspace.
+- Convert FiveM and Assetto Corsa cars with a compatible ZFT template.
+- Bake diffuse textures for paint edits, library wheels and props.
+
+In-game loading is unverified.
+
 ## Studio 0.5.4 | FiveM tuning and lighting
 
 - Fit linked body kits on FiveM cars and export them assembled.
