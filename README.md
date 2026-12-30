@@ -4,7 +4,17 @@
 
 This repository publishes [version notices](latest.json) for AC2GTA Studio. Members get Windows downloads through Patreon.
 
-## Studio 0.6.0 | GTA VI BETA
+## ⭐ Studio 0.6.1 | First Patreon release ⭐
+
+[Download Studio 0.6.1 for Windows x64 on Patreon](https://www.patreon.com/ac2gta/posts/ac2gta-studio-is-179901277) with Tier 2 or Tier 3.
+
+- Convert Assetto Corsa cars to FiveM or edit existing FiveM resources.
+- Fit wheels and body kits, transfer liveries and mount animated LEDs on moving panels.
+- Turn a logo into a 3D badge and preview the engine from idle to redline.
+
+**GTA VI ALPHA is under construction.** Some wheels and materials are previews. In-game exports are still unverified.
+
+## Studio 0.6.0 | GTA VI editing
 
 - Edit ZFT vehicles and ZDR parts in a Vice City themed workspace.
 - Convert FiveM and Assetto Corsa cars with a compatible ZFT template.
