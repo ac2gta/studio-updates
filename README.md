@@ -4,6 +4,15 @@
 
 This repository publishes [version notices](latest.json) for AC2GTA Studio. Members get Windows downloads through Patreon.
 
+## Studio 0.6.2 | Vehicle imports and project fixes
+
+- GTA VI ALPHA reads more mesh and UV layouts and loads textures more reliably.
+- Wheel previews use each wheel's tyre and brake measurements and show matching rims when the pack includes them.
+- Mixed vehicle packs show each model's folder, making it easier to tell similar files apart.
+- Safer project saves and better recovery of material settings in older GTA VI projects.
+
+**GTA VI is still in ALPHA.** Some wheel and brake details are preview-only. In-game exports remain unverified.
+
 ## ⭐ Studio 0.6.1 | First Patreon release ⭐
 
 [Download Studio 0.6.1 for Windows x64 on Patreon](https://www.patreon.com/ac2gta/posts/ac2gta-studio-is-179901277) with Tier 2 or Tier 3.

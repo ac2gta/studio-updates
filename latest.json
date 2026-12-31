@@ -1,4 +1,4 @@
 {
-  "version": "0.6.1",
-  "summary": "AC2GTA Studio is FINALLY RELEASED on Patreon for Tier 2 and Tier 3! Convert Assetto Corsa cars to FiveM, fit wheels and transfer liveries. GTA VI ALPHA is under construction."
+  "version": "0.6.2",
+  "summary": "GTA VI ALPHA imports more mesh and texture layouts. Wheel previews use individual tyre and brake sizes and show matching rims when included. Mixed vehicle packs now show each model's folder. Safer project saves and better recovery of material settings."
 }
